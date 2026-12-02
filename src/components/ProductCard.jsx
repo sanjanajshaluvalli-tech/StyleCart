@@ -11,6 +11,10 @@ function ProductCard({ product, addToCart }) {
             <img
                 src={product.image}
                 alt={product.name}
+                loading="lazy"
+                decoding="async"
+                width="300"
+                height="250"
             />
 
             <div className="product-info">
