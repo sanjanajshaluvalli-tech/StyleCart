@@ -1,0 +1,149 @@
+
+.cart-page {
+    padding: 45px 8%;
+    min-height: 500px;
+}
+
+.cart-page h1 {
+    text-align: center;
+    color: #2879c7;
+    margin-bottom: 35px;
+}
+
+.empty-cart {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.empty-cart p {
+    color: #666666;
+    margin: 15px 0 25px;
+}
+
+.empty-cart a {
+    display: inline-block;
+    background-color: #2879c7;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.cart-items {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.cart-item {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.07);
+}
+
+.cart-item img {
+    width: 110px;
+    height: 110px;
+    object-fit: contain;
+    background-color: #f5f9ff;
+    border-radius: 8px;
+    padding: 8px;
+}
+
+.cart-item-info {
+    flex: 1;
+}
+
+.cart-item-info h3 {
+    color: #333333;
+    margin-bottom: 8px;
+}
+
+.cart-item-info p {
+    color: #2879c7;
+    font-weight: bold;
+}
+
+.quantity-controls {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin: 12px 0;
+}
+
+.quantity-controls button {
+    width: 30px;
+    height: 30px;
+    border: none;
+    background-color: #eaf4ff;
+    color: #2879c7;
+    font-size: 18px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.remove-btn {
+    background: none;
+    border: none;
+    color: #d9534f;
+    cursor: pointer;
+}
+
+.item-total {
+    color: #2879c7;
+}
+
+.cart-summary {
+    margin-top: 30px;
+    padding: 25px;
+    background-color: #eaf4ff;
+    border-radius: 10px;
+    text-align: right;
+}
+
+.cart-summary h3 {
+    color: #2879c7;
+    margin: 15px 0;
+}
+
+.checkout-btn {
+    background-color: #2879c7;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.checkout-btn:hover {
+    background-color: #1d65a8;
+}
+
+@media (max-width: 600px) {
+    .cart-page {
+        padding: 30px 5%;
+    }
+
+    .cart-item {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .cart-item img {
+        width: 85px;
+        height: 85px;
+    }
+
+    .item-total {
+        width: 100%;
+        text-align: right;
+    }
+
+    .cart-summary {
+        text-align: center;
+    }
+}
